@@ -11,7 +11,6 @@ DROP TABLE IF EXISTS `mapel`;
 DROP TABLE IF EXISTS `guru`;
 SET FOREIGN_KEY_CHECKS = 1;
 
--- ---------------------- STRUKTUR TABEL ----------------------
 CREATE TABLE `guru` (
   `id_guru`   INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `nip`       VARCHAR(20)  NOT NULL,
@@ -83,7 +82,6 @@ CREATE TABLE `presensi` (
   CONSTRAINT `fk_presensi_siswa`  FOREIGN KEY (`id_siswa`)  REFERENCES `siswa`  (`id_siswa`)  ON UPDATE CASCADE ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- ---------------------- DATA UJI ----------------------
 INSERT INTO `guru` (`nip`, `nama_guru`, `email`, `telepon`) VALUES
 ('197805122005011002', 'Drs. Ahmad Fauzi', 'ahmad.fauzi@smanusantara.sch.id', '081234567801'),
 ('198003142006042001', 'Siti Nurhaliza, S.Pd', 'siti.nurhaliza@smanusantara.sch.id', '081234567802'),
