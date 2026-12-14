@@ -84,7 +84,6 @@ GROUP BY s.id_siswa, s.nama_siswa
 HAVING COUNT(*) >= 1
 ORDER BY jumlah_alpha DESC;
 
--- Beban mengajar guru (jumlah jadwal)
 SELECT g.nama_guru, COUNT(j.id_jadwal) AS jumlah_jadwal
 FROM guru g LEFT JOIN jadwal j ON j.id_guru = g.id_guru
 GROUP BY g.id_guru, g.nama_guru ORDER BY jumlah_jadwal DESC;
